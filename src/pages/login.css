@@ -172,20 +172,21 @@ body {
   color: #737373;
 }
 
-@media (max-width: 768px) {
-  body {
-    align-items: flex-start;
-  }
+@media (max-width: 540px) {
+   body{
+    background-color: white;
+   }
 
   .login-container {
     width: 100%;
+    height: 100vh;
     padding: 32px;
     gap: 60px;
-    align-items: flex-start;
+    align-items: start;
   }
 
   .login-card {
-    background: transparent;
+    background-color: transparent;
     padding: 0;
   }
 }

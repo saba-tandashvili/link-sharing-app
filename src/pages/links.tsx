@@ -1,6 +1,8 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useNavigate, useOutletContext } from "react-router-dom";
 import mainLogo from "../assets/images/logo-devlinks-large.svg";
+import Logosmall from "../assets/images/logo-devlinks-small.svg"
+import Preview from "../assets/images/icon-preview-header.svg"
 import phoneMockup from "../assets/images/illustration-phone-mockup.svg";
 import emptyImg from "../assets/images/illustration-empty.svg";
 import linkSvg from "../assets/images/icon-link.svg";
@@ -42,6 +44,7 @@ export default function SocialLinks() {
   }: any = useOutletContext();
 
   const [invalidIds, setInvalidIds] = useState<number[]>([]);
+  const [width, setWidth] = useState(window.innerWidth)
 
   const createLink = () => {
     if (items.length >= 5) return;
@@ -82,10 +85,23 @@ export default function SocialLinks() {
     setInvalidIds(bad);
   };
 
+  useEffect(() => {
+    const handleResize = () => {
+      setWidth(window.innerWidth);
+      
+    };
+
+    window.addEventListener("resize", handleResize);
+
+    handleResize();
+
+    return () => window.removeEventListener("resize", handleResize);
+  }, [width]);
+
   return (
     <div className="links-page">
       <header className="navbar">
-        <img src={mainLogo} className="nav-logo" />
+        <img src={width < 770 ? Logosmall : mainLogo} className="nav-logo" />
 
         <nav className="nav-buttons">
           <button className="nav-btn active">
@@ -100,7 +116,7 @@ export default function SocialLinks() {
         </nav>
 
         <button className="preview-btn" onClick={() => navigate("/preview")}>
-          Preview
+          {width < 770 ? <img src={Preview} alt="" /> : "Preview"}
         </button>
       </header>
 
