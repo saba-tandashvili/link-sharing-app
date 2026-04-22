@@ -60,7 +60,9 @@ export default function SignIn() {
               )}
             </div>
 
-            <div className={`input-with-icon ${emailError ? "error-border" : ""}`}>
+            <div
+              className={`input-with-icon ${emailError ? "error-border" : ""}`}
+            >
               <img src={mailIcon} alt="" />
               <input
                 type="text"
@@ -78,12 +80,16 @@ export default function SignIn() {
               </p>
               {passError && (
                 <span className="error-message">
-                  {password.length === 0 ? "Can't be empty" : "Please check again"}
+                  {password.length === 0
+                    ? "Can't be empty"
+                    : "Please check again"}
                 </span>
               )}
             </div>
 
-            <div className={`input-with-icon ${passError ? "error-border" : ""}`}>
+            <div
+              className={`input-with-icon ${passError ? "error-border" : ""}`}
+            >
               <img src={lockIcon} alt="" />
               <input
                 type="password"

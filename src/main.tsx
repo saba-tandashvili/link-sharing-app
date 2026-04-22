@@ -1,7 +1,8 @@
 import { createRoot } from "react-dom/client";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 
-import Layout from "./pages/layout"; 
+import AppLayout from "./pages/layout";
+
 import Login from "./pages/login";
 import Signup from "./pages/signup";
 import Links from "./pages/links";
@@ -10,30 +11,30 @@ import Preview from "./pages/preview";
 
 const router = createBrowserRouter([
   {
-    path: "/Login",
+    path: "/login",
     element: <Login />,
   },
   {
-    path: "/Sign-up",
+    path: "/sign-up",
     element: <Signup />,
   },
   {
-    element: <Layout />, 
+    element: <AppLayout />,
     children: [
       {
-        path: "/", 
+        path: "/",
         element: <Login />,
       },
       {
-        path: "/Links",
+        path: "/links",
         element: <Links />,
       },
       {
-        path: "/Profile",
+        path: "/profile",
         element: <Profile />,
       },
       {
-        path: "/Preview",
+        path: "/preview",
         element: <Preview />,
       },
     ],
@@ -41,5 +42,5 @@ const router = createBrowserRouter([
 ]);
 
 createRoot(document.getElementById("root")!).render(
-  <RouterProvider router={router} />
+  <RouterProvider router={router} />,
 );

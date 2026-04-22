@@ -6,6 +6,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  transition: 0.2s;
 }
 
 body {
@@ -13,7 +14,6 @@ body {
   background: #fafafa;
   color: #333;
   min-height: 100vh;
-
   display: flex;
   justify-content: center;
   align-items: center;
@@ -22,7 +22,6 @@ body {
 .login-container {
   width: 476px;
   padding: 20px;
-
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -43,7 +42,6 @@ body {
   background: #fff;
   border-radius: 12px;
   padding: 40px;
-
   display: flex;
   flex-direction: column;
 }
@@ -89,10 +87,8 @@ body {
   border-radius: 8px;
   border: 1px solid #d9d9d9;
   background: #fff;
-
   display: flex;
   align-items: center;
-
   transition: 0.2s ease;
 }
 
@@ -131,7 +127,7 @@ body {
 }
 
 .error-border {
-  border-color: #ff3939 !important;
+  border-color: #ff3939;
   box-shadow: 0 0 8px rgba(255, 57, 57, 0.25);
 }
 
@@ -139,16 +135,13 @@ body {
   margin-top: 24px;
   height: 48px;
   width: 100%;
-
   border: none;
   border-radius: 8px;
   background: #633cff;
   color: #fff;
-
   font-size: 16px;
   font-weight: 700;
   cursor: pointer;
-
   transition: 0.2s ease;
 }
 

@@ -74,7 +74,9 @@ export default function Register() {
               )}
             </div>
 
-            <div className={`input-with-icon ${emailErr ? "error-border" : ""}`}>
+            <div
+              className={`input-with-icon ${emailErr ? "error-border" : ""}`}
+            >
               <img src={mailIcon} alt="" />
               <input
                 type="text"
@@ -126,7 +128,9 @@ export default function Register() {
               )}
             </div>
 
-            <div className={`input-with-icon ${confirmErr ? "error-border" : ""}`}>
+            <div
+              className={`input-with-icon ${confirmErr ? "error-border" : ""}`}
+            >
               <img src={lockIcon} alt="" />
               <input
                 type="password"
@@ -136,9 +140,7 @@ export default function Register() {
               />
             </div>
 
-            <p className="info">
-              Password must contain at least 8 characters
-            </p>
+            <p className="info">Password must contain at least 8 characters</p>
           </div>
 
           <button type="submit" className="login-button">

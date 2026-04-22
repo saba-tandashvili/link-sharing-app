@@ -1,3 +1,8 @@
+* {
+  margin: 0;
+  transition: 0.2s;
+}
+
 .links-page,
 .profile-page {
   min-height: 100vh;
@@ -9,11 +14,9 @@
   max-width: 1392px;
   margin: 0 auto 24px;
   padding: 16px 24px;
-
   display: flex;
   align-items: center;
   justify-content: space-between;
-
   background: #fff;
   border-radius: 12px;
 }
@@ -31,11 +34,9 @@
   display: flex;
   align-items: center;
   gap: 8px;
-
   padding: 11px 26px;
   border: none;
   border-radius: 8px;
-
   background: transparent;
   color: #737373;
   font-weight: 600;
@@ -51,7 +52,6 @@
   padding: 11px 26px;
   border-radius: 8px;
   border: 1px solid #633cff;
-
   background: transparent;
   color: #633cff;
   font-weight: 600;
@@ -62,7 +62,6 @@
 .profile-main-content {
   max-width: 1392px;
   margin: 0 auto;
-
   display: flex;
   gap: 24px;
 }
@@ -70,11 +69,9 @@
 .preview-column {
   flex: 0 0 420px;
   height: calc(100vh - 150px);
-
   display: flex;
   align-items: center;
   justify-content: center;
-
   background: #fff;
   border-radius: 12px;
 }
@@ -126,16 +123,13 @@
 .phone-profile-preview .preview-name {
   width: 160px;
   min-height: 24px;
-
   font-size: 16px !important;
   font-weight: 700;
   text-align: center;
   line-height: 1.2;
-
   color: #333;
   margin-bottom: 4px;
   background: #fff;
-
   word-break: break-word;
 }
 
@@ -146,14 +140,11 @@
 .phone-profile-preview .preview-email {
   width: 120px;
   min-height: 18px;
-
   font-size: 12px !important;
   text-align: center;
   line-height: 1.2;
-
   color: #737373;
   background: #fff;
-
   word-break: break-word;
 }
 
@@ -166,7 +157,6 @@
   top: 278px;
   left: 35px;
   right: 35px;
-
   display: flex;
   flex-direction: column;
   gap: 20px;
@@ -176,11 +166,9 @@
 .phone-link-pill {
   height: 44px;
   padding: 0 16px;
-
   display: flex;
   align-items: center;
   justify-content: space-between;
-
   border-radius: 8px;
   font-size: 12px;
   color: #fff;
@@ -237,10 +225,8 @@
 
 .customize-column {
   flex: 1;
-
   display: flex;
   flex-direction: column;
-
   background: #fff;
   border-radius: 12px;
   overflow: hidden;
@@ -266,22 +252,18 @@
 .add-link-btn {
   width: 100%;
   padding: 11px;
-
   border-radius: 8px;
   border: 1px solid #633cff;
-
   background: transparent;
   color: #633cff;
   font-weight: 600;
   cursor: pointer;
-
   margin-bottom: 24px;
 }
 
 .empty-state {
   padding: 60px;
   text-align: center;
-
   background: #fafafa;
   border-radius: 12px;
 }
@@ -294,7 +276,6 @@
 .link-card {
   padding: 20px;
   margin-bottom: 24px;
-
   background: #fafafa;
   border-radius: 12px;
 }
@@ -345,14 +326,11 @@
 .input-field {
   height: 48px;
   padding: 0 16px;
-
   display: flex;
   align-items: center;
-
   border-radius: 8px;
   border: 1px solid #d9d9d9;
   background: #fff;
-
   position: relative;
   transition: 0.2s ease;
 }
@@ -378,7 +356,6 @@
   border: none;
   outline: none;
   background: transparent;
-
   font-size: 16px;
   color: #333;
 }
@@ -394,10 +371,8 @@
   display: flex;
   align-items: center;
   gap: 16px;
-
   padding: 20px;
   margin-bottom: 24px;
-
   background: #fafafa;
   border-radius: 12px;
 }
@@ -410,19 +385,15 @@
 .image-upload-box {
   width: 193px;
   height: 193px;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
   border-radius: 12px;
   overflow: hidden;
   cursor: pointer;
-
   background: #efebff;
   background-size: cover;
   background-position: center;
-
   position: relative;
 }
 
@@ -431,7 +402,6 @@
   flex-direction: column;
   align-items: center;
   gap: 8px;
-
   font-weight: 700;
   color: #633cff;
   z-index: 2;
@@ -440,10 +410,8 @@
 .upload-overlay.has-image {
   width: 100%;
   height: 100%;
-
   display: flex;
   justify-content: center;
-
   color: #fff;
   background: rgba(0, 0, 0, 0.5);
 }
@@ -480,11 +448,9 @@
   flex: 2;
   height: 48px;
   padding: 0 16px;
-
   border-radius: 8px;
   border: 1px solid #d9d9d9;
   background: #fff;
-
   font-size: 16px;
   outline: none;
   transition: 0.2s ease;
@@ -497,20 +463,16 @@
 
 .sticky-footer {
   padding: 24px 40px;
-
   display: flex;
   justify-content: flex-end;
-
   border-top: 1px solid #d9d9d9;
   background: #fff;
 }
 
 .save-btn {
   padding: 11px 27px;
-
   border: none;
   border-radius: 8px;
-
   background: #633cff;
   color: #fff;
   font-weight: 600;

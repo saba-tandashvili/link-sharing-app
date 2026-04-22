@@ -43,16 +43,11 @@ export default function PreviewPage() {
     <div className="preview-container">
       <div className="preview-header-area">
         <nav className="preview-nav">
-          <button
-            className="nav-btn-editor"
-            onClick={() => router("/links")}
-          >
+          <button className="nav-btn-editor" onClick={() => router("/links")}>
             Back to Editor
           </button>
 
-          <button className="nav-btn-share">
-            Share Link
-          </button>
+          <button className="nav-btn-share">Share Link</button>
         </nav>
       </div>
 
@@ -87,10 +82,7 @@ export default function PreviewPage() {
                   className={`link-pill pill-${className}`}
                 >
                   <div className="pill-content">
-                    <img
-                      src={icons[item.platform]}
-                      className="pill-icon"
-                    />
+                    <img src={icons[item.platform]} className="pill-icon" />
                     <span>{item.platform}</span>
                   </div>
 

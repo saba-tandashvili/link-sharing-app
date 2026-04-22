@@ -39,8 +39,11 @@ export default function UserProfile() {
   const navigate = useNavigate();
   const fileRef = useRef<HTMLInputElement>(null);
 
-  const { profileData: user, setProfileData: setUser, links }: any =
-    useOutletContext();
+  const {
+    profileData: user,
+    setProfileData: setUser,
+    links,
+  }: any = useOutletContext();
 
   const onFileSelect = (e: React.ChangeEvent<HTMLInputElement>) => {
     const selected = e.target.files?.[0];
@@ -75,10 +78,7 @@ export default function UserProfile() {
           </button>
         </nav>
 
-        <button
-          className="preview-btn"
-          onClick={() => navigate("/preview")}
-        >
+        <button className="preview-btn" onClick={() => navigate("/preview")}>
           Preview
         </button>
       </header>
@@ -103,9 +103,7 @@ export default function UserProfile() {
                     : ""}
                 </h2>
 
-                <p className="preview-email">
-                  {user.email || ""}
-                </p>
+                <p className="preview-email">{user.email || ""}</p>
               </div>
             </div>
 
@@ -119,10 +117,7 @@ export default function UserProfile() {
                 return (
                   <div key={item.id} className={`phone-link-pill pill-${cls}`}>
                     <div className="pill-content">
-                      <img
-                        src={iconSet[item.platform]}
-                        className="pill-icon"
-                      />
+                      <img src={iconSet[item.platform]} className="pill-icon" />
                       <span>{item.platform}</span>
                     </div>
                     <span className="arrow">→</span>
@@ -148,20 +143,14 @@ export default function UserProfile() {
                 className="image-upload-box"
                 onClick={() => fileRef.current?.click()}
                 style={{
-                  backgroundImage: user.image
-                    ? `url(${user.image})`
-                    : "none",
+                  backgroundImage: user.image ? `url(${user.image})` : "none",
                 }}
               >
                 <div
-                  className={`upload-overlay ${
-                    user.image ? "has-image" : ""
-                  }`}
+                  className={`upload-overlay ${user.image ? "has-image" : ""}`}
                 >
                   <img src={uploadIcon} />
-                  <span>
-                    {user.image ? "Change Image" : "+ Upload Image"}
-                  </span>
+                  <span>{user.image ? "Change Image" : "+ Upload Image"}</span>
                 </div>
 
                 <input
